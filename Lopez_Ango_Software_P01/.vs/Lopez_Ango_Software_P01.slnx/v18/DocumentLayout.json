@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Alexis\\Desktop\\AlexisLopez_ChristianAngo_Software_prueba01\\Lopez_Ango_Software_P01\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{47FCAFA6-80F9-4375-B89F-14E132D4B173}|Lopez_Ango_Software_P01\\Lopez_Ango_Software_P01.csproj|c:\\users\\alexis\\desktop\\alexislopez_christianango_software_prueba01\\lopez_ango_software_p01\\lopez_ango_software_p01\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{47FCAFA6-80F9-4375-B89F-14E132D4B173}|Lopez_Ango_Software_P01\\Lopez_Ango_Software_P01.csproj|solutionrelative:lopez_ango_software_p01\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FCC8DD6B-97EA-3845-36EE-30F129106218}|Lopez_Ango_Software_P01\\Lopez_Ango_Software_P01.csproj|c:\\users\\alexis\\desktop\\alexislopez_christianango_software_prueba01\\lopez_ango_software_p01\\lopez_ango_software_p01\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCC8DD6B-97EA-3845-36EE-30F129106218}|Lopez_Ango_Software_P01\\Lopez_Ango_Software_P01.csproj|solutionrelative:lopez_ango_software_p01\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{47FCAFA6-80F9-4375-B89F-14E132D4B173}|Lopez_Ango_Software_P01\\Lopez_Ango_Software_P01.csproj|c:\\users\\alexis\\desktop\\alexislopez_christianango_software_prueba01\\lopez_ango_software_p01\\lopez_ango_software_p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{47FCAFA6-80F9-4375-B89F-14E132D4B173}|Lopez_Ango_Software_P01\\Lopez_Ango_Software_P01.csproj|solutionrelative:lopez_ango_software_p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FCC8DD6B-97EA-3845-36EE-30F129106218}|Lopez_Ango_Software_P01\\Lopez_Ango_Software_P01.csproj|c:\\users\\alexis\\desktop\\alexislopez_christianango_software_prueba01\\lopez_ango_software_p01\\lopez_ango_software_p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCC8DD6B-97EA-3845-36EE-30F129106218}|Lopez_Ango_Software_P01\\Lopez_Ango_Software_P01.csproj|solutionrelative:lopez_ango_software_p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,7 +28,7 @@
               "RelativeDocumentMoniker": "Lopez_Ango_Software_P01\\Appointment.cs",
               "ToolTip": "C:\\Users\\Alexis\\Desktop\\AlexisLopez_ChristianAngo_Software_prueba01\\Lopez_Ango_Software_P01\\Lopez_Ango_Software_P01\\Appointment.cs",
               "RelativeToolTip": "Lopez_Ango_Software_P01\\Appointment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-02T13:42:03.323Z",
               "EditorCaption": ""
@@ -43,8 +43,7 @@
               "RelativeToolTip": "Lopez_Ango_Software_P01\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T13:36:27.39Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-02T13:36:27.39Z"
             }
           ]
         }

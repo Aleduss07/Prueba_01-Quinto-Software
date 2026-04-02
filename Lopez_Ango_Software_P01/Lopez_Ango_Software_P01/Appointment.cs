@@ -6,16 +6,26 @@ namespace Lopez_Ango_Software_P01;
 
 public class Appointment
 {
-    public Guid Id { get; set; }
-    public Guid PatientId { get; set; }
-    public Guid DentistId { get; set; }
-    public AppointmentStatus Status { get; set; }
-    public void Cancel(Appointment appointment)
+    public Guid Id { get; private set; }
+    public Guid PatientId { get; private set; }
+    public Guid DentistId { get; private set; }
+    public AppointmentStatus Status { get; private set; }
+
+    public Appointment(Guid patientId, Guid dentistId)
     {
-        if (appointment.Status == AppointmentStatus.Completed)
+        Id = Guid.CreateVersion7();
+        PatientId = patientId;
+        DentistId = dentistId;
+        Status = AppointmentStatus.Scheduled;
+    }
+
+    public void Cancel()
+    {
+        if (Status == AppointmentStatus.Completed)
         {
-            throw new Exception("No se puede cancelar");
+            throw new BusinessRuleException("No se puede cancelar");
         }
-        appointment.Status = AppointmentStatus.Cancelled;
+
+        Status = AppointmentStatus.Cancelled;
     }
 }

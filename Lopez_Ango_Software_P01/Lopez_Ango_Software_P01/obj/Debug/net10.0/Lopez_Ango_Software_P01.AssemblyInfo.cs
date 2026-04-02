@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lopez_Ango_Software_P01")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d6e7b30b2d0b264007e7813570e00ded7845221")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lopez_Ango_Software_P01")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lopez_Ango_Software_P01")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
